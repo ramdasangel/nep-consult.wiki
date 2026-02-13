@@ -119,14 +119,14 @@ NEP-2020 readiness depends on depth progression, not adoption. Movement from D1/
 
 ## Part 4: Instruments & Tools
 
-### 4.1 Teacher NEP Readiness Questions (Orientation + Practice Depth)
+### 4.1 [[Teacher NEP Readiness Questions]] (Orientation + Practice Depth)
 - 15 multiple-choice questions + 5 situation-based questions
 - Each option maps to one FP and one depth band (D1–D4)
 - Covers: Each Child is Unique, Diagnosing Learning Levels, Competency-Based Learning, Teacher Upskilling, Parent-Teacher Collaboration
 - Available in English and Marathi
 - Includes a 3-level rubric (Level 1 = NEP-aligned, Level 2 = partial, Level 3 = traditional)
 
-### 4.2 School Leader NEP Readiness Questions
+### 4.2 [[School Leader NEP Readiness Questions]]
 - 15+ questions targeting leadership orientation
 - Each option maps to one FP
 - Covers: classroom observation priorities, learning data use, lesson plan review, teacher support, parent engagement
