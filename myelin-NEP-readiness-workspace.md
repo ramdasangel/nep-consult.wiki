@@ -134,13 +134,13 @@ NEP-2020 readiness depends on depth progression, not adoption. Movement from D1/
 - Includes rubric mapping
 
 ### 4.3 Practice Diagnostics (Enablement & Systems Baseline)
-**Teacher Lens (Areas A1–A4):**
+**[[Teacher Lens (Areas A1–A4)]]:**
 - A1: Continuous Learning Diagnostics (Access, Usability, Follow-through, Collective Use, Student Clarity)
 - A2: Teacher Development & Growth Support (Structure, Safety, Peer Learning, Experimentation, Growth Culture)
 - A3: HPC Teacher Enablement (Understanding, Clarity, Time, Use, Student Role)
 - A4: Parent & Community Support (Communication, Guidance, Facilitation, Recognition)
 
-**Leadership Lens (Areas B1–B5):**
+**[[Leadership Lens (Areas B1–B5)]]:**
 - B1: NEP Governance & Ownership
 - B2: Data-Informed Decision Culture
 - B3: Teacher Development Culture
