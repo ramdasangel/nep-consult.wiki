@@ -1,36 +1,4 @@
-# Project Kshitij (क्षितिज) — Consolidated Document & Analysis
-
-## Document Inventory
-
-| # | File Name | Type | Location |
-|---|-----------|------|----------|
-| 1 | Project_Kshitij_Summary.md | Markdown | Root |
-| 2 | PRD_Teacher_Intervention_Logging.md | Markdown | Root |
-| 3 | Micro Intervention Tasks.docx | Word | Root |
-| 4 | NEP-2020 readiness assessment- research study-DES- ProjectPlan.docx.docx | Word | Root |
-| 5 | Practice Diagnostics english.docx | Word | Root |
-| 6 | Practice Diagnostics marathi.docx | Word | Root |
-| 7 | Teacher's NEP Readiness Questions, Rubric.docx | Word | Root |
-| 8 | Teacher's NEP Readiness Questions_Marathi.docx | Word | Root |
-| 9 | School Leader's NEP Readiness Questions, Rubric.docx | Word | Root |
-| 10 | School Leader's NEP Readiness Questions_Marathi.docx | Word | Root |
-| 11 | NEP-2020-readiness_Assessment -WIP Marathi.docx | Word | Root |
-| 12 | Kshitij Dashboards.pdf | PDF | Printed/ |
-| 13 | Kshitij-FP-Design.pdf | PDF | Printed/ |
-| 14 | Kshitij-InterventionLogingDesign.pdf | PDF | Printed/ |
-| 15 | Kshitij-SignalHirerchicalView-Design.pdf | PDF | Printed/ |
-| 16 | MircoTask and SRI.pdf | PDF | Printed/ |
-| 17 | NEP-2020 Readiness UX.pdf | PDF | Printed/ |
-| 18 | NEP-2020-SRI-Construct-Design.pdf | PDF | Printed/ |
-| 19 | NEP-2020-SRI-WIP.-V1.pdf | PDF | Printed/ |
-| 20 | SET.pdf | PDF | Printed/ |
-| 21 | School Leaders NEP Readiness-Baseline-Design.pdf | PDF | Printed/ |
-| 22 | Teachers NEP Readiness Questions, Rubric.pdf | PDF | Printed/ |
-| 23 | क्षितिज.pdf | PDF | Printed/ |
-| 24 | myelin-NEP Readiness Micro Interventions1.pdf | PDF | Printed/ |
-| 25 | myelin-NEP Readiness Micro Interventions1.pptx | PPTX | Printed/ |
-
----
+# Project Kshitij (क्षितिज) — Consolidated Workpage
 
 ## Part 1: Project Overview
 
